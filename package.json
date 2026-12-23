@@ -1,0 +1,12 @@
+{
+  "name": "rdesk-pix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gerador de QR Code Pix que roda inteiro no navegador",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  }
+}
